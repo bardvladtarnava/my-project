@@ -85,7 +85,7 @@ final class NativeDemoTabBarController: UIViewController, MainTabRoutingProtocol
         if case let .documents(type) = action,
            let childAction = type?.rawValue,
            let embeddable = selectedController as? MainEmbeddable {
-            embeddable.processAction(action: childAction)
+             embeddable.processAction(action: childAction)
         }
     }
 
@@ -171,6 +171,6 @@ final class NativeDemoTabBarController: UIViewController, MainTabRoutingProtocol
     }
 }
 
-private final class NativeDemoDocumentsHolder: DocumentCollectionHolderProtocol {
+private final class NativeDemoDocumentsHolder: NSObject, DocumentCollectionHolderProtocol {
     func updateBackgroundImage(image _: UIImage?) {}
 }
