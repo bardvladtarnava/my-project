@@ -1,0 +1,37 @@
+%PDF-1.4
+% NativeDemo monochrome vector icon
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 24 24] /Resources << >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 337 >>
+stream
+q
+1 J 1 j 1.65 w 0 0 0 RG 0 0 0 rg
+6 3 m 18 3 l 18 21 l 6 21 l 6 3 l h S
+9 7 m 15 7 l S
+9 10 m 15 10 l S
+12 13 m 14.5 13 16.5 15 16.5 17.5 c 16.5 20 14.5 22 12 22 c 9.5 22 7.5 20 7.5 17.5 c 7.5 15 9.5 13 12 13 c S
+12 15 m 12.8 16.7 l 14.7 17 l 13.3 18.3 l 13.6 20.2 l 12 19.3 l 10.4 20.2 l 10.7 18.3 l 9.3 17 l 11.2 16.7 l 12 15 l h f
+Q
+endstream
+endobj
+xref
+0 5
+0000000000 65535 f 
+0000000045 00000 n 
+0000000094 00000 n 
+0000000151 00000 n 
+0000000253 00000 n 
+0000000623 00000 n 
+trailer
+<< /Size 5 /Root 1 0 R >>
+startxref
+640
+%%EOF

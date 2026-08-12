@@ -1,0 +1,61 @@
+workflows:
+  ios-simulator:
+    name: DiiaOpenSource iOS Simulator
+    instance_type: mac_mini_m2
+    max_build_duration: 120
+
+    environment:
+      xcode: latest
+      vars:
+        XCODE_PROJECT: "DiiaOpenSource.xcodeproj"
+        XCODE_SCHEME: "DiiaOpenSource"
+
+    cache:
+      cache_paths:
+        - $HOME/Library/Caches/org.swift.swiftpm
+        - $HOME/Library/Developer/Xcode/DerivedData
+
+    scripts:
+      - name: Show Xcode version
+        script: |
+          xcodebuild -version
+
+      - name: Resolve Swift Package Manager dependencies
+        script: |
+          xcodebuild \
+            -resolvePackageDependencies \
+            -project "$XCODE_PROJECT" \
+            -scheme "$XCODE_SCHEME"
+
+      - name: Build for iOS Simulator
+        script: |
+          set -o pipefail
+          xcodebuild build \
+            -project "$XCODE_PROJECT" \
+            -scheme "$XCODE_SCHEME" \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Package simulator app
+        script: |
+          mkdir -p "$CM_BUILD_DIR/artifacts"
+          APP_PATH=$(find "$HOME/Library/Developer/Xcode/DerivedData" \
+            -type d \
+            -path "*/Build/Products/Debug-iphonesimulator/*.app" \
+            -print -quit)
+
+          if [ -z "$APP_PATH" ]; then
+            echo "No simulator .app was produced"
+            exit 1
+          fi
+
+          echo "Packaging: $APP_PATH"
+          ditto -c -k --sequesterRsrc --keepParent \
+            "$APP_PATH" \
+            "$CM_BUILD_DIR/artifacts/DiiaOpenSource-Simulator.zip"
+
+    artifacts:
+      - artifacts/DiiaOpenSource-Simulator.zip
+      - $HOME/Library/Developer/Xcode/DerivedData/**/Build/Products/Debug-iphonesimulator/*.app

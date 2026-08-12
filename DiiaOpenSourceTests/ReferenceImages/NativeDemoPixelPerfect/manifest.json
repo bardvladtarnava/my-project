@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 2,
+  "referenceCanvas": {
+    "width": 390,
+    "height": 844
+  },
+  "comparisonContentSize": {
+    "width": 390,
+    "height": 728
+  },
+  "maskMeaning": "White pixels participate in comparison; black pixels are excluded privacy redactions or system chrome.",
+  "references": [
+    {
+      "id": "feed",
+      "sourcePath": "photo/what should be/IMG_5579.jpg",
+      "sourceSHA256": "5e2bcb83f5cdfb7e00188ad530a96a3ab0999e445583deba755285962d1f069b",
+      "sourceSize": { "width": 576, "height": 1280 },
+      "crop": { "x": 0, "y": 32, "width": 576, "height": 1143 },
+      "baselinePath": "feed.png",
+      "maskPath": "feed-mask.png",
+      "referenceContentRect": { "x": 0, "y": 59, "width": 390, "height": 732 },
+      "excludedSystemChromeRectangles": [
+        { "x": 0, "y": 0, "width": 390, "height": 59 },
+        { "x": 0, "y": 810, "width": 390, "height": 34 }
+      ],
+      "maskedRectangles": [
+        { "x": 108, "y": 47, "width": 123, "height": 42 }
+      ]
+    },
+    {
+      "id": "document-face",
+      "sourcePath": "photo/what should be/IMG_5580.jpg",
+      "sourceSHA256": "03315d8c9552c3541ad31730d607c1d250676d2724f63144a4572c14fc1ca2aa",
+      "sourceSize": { "width": 632, "height": 1280 },
+      "crop": { "x": 0, "y": 32, "width": 632, "height": 1143 },
+      "baselinePath": "document-face.png",
+      "maskPath": "document-face-mask.png",
+      "referenceContentRect": { "x": 0, "y": 59, "width": 390, "height": 777 },
+      "excludedSystemChromeRectangles": [
+        { "x": 0, "y": 0, "width": 390, "height": 59 },
+        { "x": 0, "y": 810, "width": 390, "height": 34 }
+      ],
+      "maskedRectangles": [
+        { "x": 58, "y": 214, "width": 151, "height": 183 },
+        { "x": 203, "y": 318, "width": 93, "height": 107 }
+      ]
+    },
+    {
+      "id": "services",
+      "sourcePath": "photo/what should be/IMG_5581.jpg",
+      "sourceSHA256": "2d35a0664d07f9bc0f9d27f87f81b221ea502ca81c9eb716a3c691f1c14f6acf",
+      "sourceSize": { "width": 576, "height": 1280 },
+      "crop": { "x": 0, "y": 32, "width": 576, "height": 1143 },
+      "baselinePath": "services.png",
+      "maskPath": "services-mask.png",
+      "referenceContentRect": { "x": 0, "y": 59, "width": 390, "height": 732 },
+      "excludedSystemChromeRectangles": [
+        { "x": 0, "y": 0, "width": 390, "height": 59 },
+        { "x": 0, "y": 810, "width": 390, "height": 34 }
+      ],
+      "maskedRectangles": []
+    },
+    {
+      "id": "document-management",
+      "sourcePath": "photo/what should be/IMG_5585.jpg",
+      "sourceSHA256": "b228558a21719811e1cc667ee7c52d483c690a189e5b11a86b93564ff93c988e",
+      "sourceSize": { "width": 576, "height": 1280 },
+      "crop": { "x": 0, "y": 32, "width": 576, "height": 1143 },
+      "baselinePath": "document-management.png",
+      "maskPath": "document-management-mask.png",
+      "referenceContentRect": { "x": 0, "y": 59, "width": 390, "height": 732 },
+      "excludedSystemChromeRectangles": [
+        { "x": 0, "y": 0, "width": 390, "height": 59 },
+        { "x": 0, "y": 810, "width": 390, "height": 34 }
+      ],
+      "maskedRectangles": []
+    }
+  ]
+}
