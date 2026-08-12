@@ -2,7 +2,7 @@ import Foundation
 import Alamofire
 import DiiaNetwork
 
-final class AuthorizationInterceptor: RequestInterceptor {
+final class AuthorizationInterceptor: RequestInterceptor, @unchecked Sendable {
     
     typealias AdaptCompletion = (Result<URLRequest, Error>) -> Void
     

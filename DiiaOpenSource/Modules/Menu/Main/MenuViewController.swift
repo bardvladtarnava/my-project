@@ -38,7 +38,9 @@ final class MenuViewController: UIViewController, Storyboarded {
     // MARK: - Configuration
     private func setupButton() {
         logoutButton.titleLabel?.font = FontBook.bigText
-        logoutButton.contentEdgeInsets = Constants.buttonInsets
+        var configuration = UIButton.Configuration.filled()
+        configuration.contentInsets = NSDirectionalEdgeInsets(top: 0, leading: 62, bottom: 0, trailing: 62)
+        logoutButton.configuration = configuration
         logoutButton.setLoadingState(.enabled, withTitle: R.Strings.menu_logout.localized())
     }
     

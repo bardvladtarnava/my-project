@@ -171,6 +171,6 @@ final class NativeDemoTabBarController: UIViewController, MainTabRoutingProtocol
     }
 }
 
-private final class NativeDemoDocumentsHolder: DocumentCollectionHolderProtocol {
+private final class NativeDemoDocumentsHolder: NSObject, DocumentCollectionHolderProtocol {
     func updateBackgroundImage(image _: UIImage?) {}
 }

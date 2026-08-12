@@ -3,7 +3,7 @@ import Foundation
 import DiiaNetwork
 import DiiaCommonServices
 
-enum FeedAPI: CommonService {
+enum FeedAPI: CommonService, Sendable {
     
     case getFeed
     case getNewsScreen

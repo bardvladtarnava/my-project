@@ -29,7 +29,8 @@ class CommunicationHelper {
     }
     
     private static func showMessengerNotInstalledAlert(_ messenger: String) {
-        guard let topController = UIApplication.shared.windows.first?.visibleViewController else { return }
+        guard let windowScene = UIApplication.shared.connectedScenes.first as? UIWindowScene,
+              let topController = windowScene.windows.first?.visibleViewController else { return }
         
         let alert = UIAlertController(title: R.Strings.communication_bot_not_available.localized(),
                                       message: R.Strings.communication_messenger_not_installed.formattedLocalized(arguments: messenger),
@@ -83,7 +84,8 @@ class CommunicationHelper {
             return
         }
         
-        guard let topController = UIApplication.shared.windows.first?.visibleViewController else { return }
+        guard let windowScene = UIApplication.shared.connectedScenes.first as? UIWindowScene,
+              let topController = windowScene.windows.first?.visibleViewController else { return }
         
         let title: String
         switch link {
